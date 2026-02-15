@@ -50,9 +50,11 @@ const ReceiptImport: React.FC<{ onComplete: () => void }> = ({ onComplete }) => 
     setResult({ ...result, items: newItems });
   };
 
+  // Explicitly type the new item to avoid 'string' vs 'Category' mismatch
   const addItem = () => {
     if (!result) return;
-    const newItems = [...(result.items || []), { id: crypto.randomUUID(), name: '', amount: 0, quantity: 1, category: 'Other' }];
+    const newItem: TransactionItem = { id: crypto.randomUUID(), name: '', amount: 0, quantity: 1, category: 'Other' };
+    const newItems = [...(result.items || []), newItem];
     setResult({ ...result, items: newItems });
   };
 
