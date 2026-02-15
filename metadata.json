@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Smart-Kakeibo PWA",
+  "description": "AI-powered household account book with receipt OCR, savings analysis, and meal planning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
